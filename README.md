@@ -14,8 +14,8 @@ Follow these steps to set up the project locally.
 ### 1. Clone the Repository (if applicable)
 
 ```bash
-git clone <repository-url>
-cd student-performance
+git clone https://github.com/Gishman-creator/ML-student-perfomance-predictor
+cd ML-student-perfomance-predictor
 ```
 
 ### 2. Create a Virtual Environment
